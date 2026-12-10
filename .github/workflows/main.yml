@@ -27,7 +27,7 @@ jobs:
 
       - name: Rename PDF Document
         run: |
-          mv main.pdf "Rajoli Girisai Madhav 3 Years AWS DevOps Resume.pdf"
+          mv main.pdf "Rajoli_Girisai_Madhav_AWS_DevOps_Resume.pdf"
 
       - name: Commit and Push Raw PDF
         run: |
