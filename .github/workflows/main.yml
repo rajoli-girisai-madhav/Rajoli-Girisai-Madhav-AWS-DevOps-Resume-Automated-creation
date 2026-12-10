@@ -33,6 +33,6 @@ jobs:
         run: |
           git config --local user.email "actions@github.com"
           git config --local user.name "github-actions[bot]"
-          git add "Rajoli Girisai Madhav 3 Years AWS DevOps Resume.pdf"
+          git add "Rajoli_Girisai_Madhav_AWS_DevOps_Resume.pdf"
           git commit -m "chore: automated pdf generation [skip ci]" || echo "No changes to commit"
           git push origin main
